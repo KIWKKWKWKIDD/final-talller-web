@@ -1,0 +1,122 @@
+<!-- Sección principal con imagen de fondo -->
+
+<div class="container-fluid py-5"
+     style="background-image: url('fondo.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 100vh;">
+
+  <!-- Título -->
+
+  <div class="text-center mb-5">
+
+   <h1 style="font-family: 'Cinzel', serif;">
+      Contacto
+   </h1>
+    <hr class="w-25 mx-auto border-2 border-dark">
+
+  </div>
+
+  <!-- Formulario -->
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-7">
+
+      <div class="p-5 rounded shadow"
+           style="background-color: rgba(255,255,255,0.85);">
+
+        <form>
+
+          <!-- Nombre y apellido -->
+
+          <div class="row">
+
+            <div class="col-md-6 mb-3">
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Nombre"
+                [(ngModel)]="nombre"
+                name="nombre">
+
+            </div>
+
+            <div class="col-md-6 mb-3">
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Apellido"
+                [(ngModel)]="apellido"
+                name="apellido">
+
+            </div>
+
+          </div>
+
+          <!-- Email -->
+
+          <div class="mb-3">
+
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Correo electrónico"
+              [(ngModel)]="email"
+              name="email">
+
+          </div>
+
+          <!-- Asunto -->
+
+          <div class="mb-3">
+
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Asunto"
+              [(ngModel)]="asunto"
+              name="asunto">
+
+          </div>
+
+          <!-- Mensaje -->
+
+          <div class="mb-4">
+
+            <textarea
+              class="form-control"
+              rows="5"
+              placeholder="Escribí tu mensaje"
+              [(ngModel)]="mensaje"
+              name="mensaje">
+            </textarea>
+
+          </div>
+
+          <!-- Botón -->
+
+          <div class="text-center">
+
+            <button
+              type="button"
+              class="btn btn-dark px-5 py-2"
+              (click)="enviarFormulario()">
+
+              ENVIAR
+
+            </button>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

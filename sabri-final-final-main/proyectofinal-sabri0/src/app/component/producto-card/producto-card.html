@@ -1,0 +1,39 @@
+
+<div class="card border-0 h-100">
+
+   <img
+      [src]="producto.imagen"
+      class="card-img-top"
+      alt="{{ producto.nombre }}">
+
+  <div class="card-body text-center">
+
+    <h6 class="text-uppercase">
+      {{ producto.nombre }}
+    </h6>
+
+    <h4 class="fw-bold">
+      ${{ producto.precio }}
+    </h4>
+
+    <p class="text-secondary mb-1">
+      3 cuotas sin interés
+    </p>
+
+    <small class="text-muted">
+      {{ producto.descripcion }}
+    </small>
+
+    <button
+      class="btn"
+      [class.btn-dark]="!agregado"
+      [class.btn-brown]="agregado"
+      (click)="onAgregar()">
+
+      {{ agregado ? 'Agregado ✓' : 'Agregar al carrito' }}
+
+    </button>
+
+  </div>
+
+</div>

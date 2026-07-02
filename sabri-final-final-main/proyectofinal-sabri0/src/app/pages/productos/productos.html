@@ -1,0 +1,57 @@
+<div class="container-fluid py-5"
+     style="
+      background-image: url('fondo.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      min-height: 100vh;
+     ">
+
+  <div class="container">
+
+    <h1 class="text-center mb-5"
+    style="
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 40px;
+      color: #3b2f2f;
+      font-weight: 400;
+      letter-spacing: 3px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #3b2f2f;
+      display: inline-block;
+      ">
+
+      COLECCIONES THV
+
+    </h1>
+    @if (productos.length > 0) {
+
+      <div class="row">
+
+        @for (p of productos; track p.id) {
+
+          <div class="col-md-3 mb-5">
+            <app-producto-card
+              [producto]="p"
+             (agregarAlCarrito)="onAgregar($event)"> 
+            </app-producto-card>
+
+          </div>
+
+        }
+
+      </div>
+
+    }
+
+    @else {
+
+      <div class="alert alert-secondary text-center">
+        No hay productos disponibles.
+      </div>
+
+    }
+
+  </div>
+
+</div>
